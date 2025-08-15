@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom button animations */
+@layer components {
+  .btn-primary {
+    @apply bg-yellow-400 hover:bg-yellow-500 text-black px-4 py-2 rounded-md font-medium;
+    @apply transform transition-all duration-200 ease-in-out;
+    @apply hover:scale-105 hover:shadow-lg active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-black hover:bg-gray-800 text-white px-4 py-2 rounded-md font-medium;
+    @apply transform transition-all duration-200 ease-in-out;
+    @apply hover:scale-105 hover:shadow-lg active:scale-95;
+  }
+  
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded text-sm;
+    @apply transform transition-all duration-200 ease-in-out;
+    @apply hover:scale-105 hover:shadow-lg active:scale-95;
+  }
+  
+  .nav-tab {
+    @apply w-full flex items-center px-4 py-2 text-left rounded-md;
+    @apply transform transition-all duration-200 ease-in-out;
+    @apply hover:scale-105 hover:shadow-md;
+  }
+  
+  .nav-tab.active {
+    @apply bg-yellow-400 text-black font-medium;
+    @apply shadow-md;
+  }
+  
+  .nav-tab:not(.active) {
+    @apply text-gray-600 hover:bg-yellow-50 hover:text-black;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* White */
+    --foreground: 0 0% 0%; /* Black */
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 0 0% 0%; /* Black */
+    --popover: 0 0% 100%; /* White */
+    --popover-foreground: 0 0% 0%; /* Black */
+    --primary: 45 100% 50%; /* UST Yellow */
+    --primary-foreground: 0 0% 0%; /* Black */
+    --secondary: 0 0% 0%; /* Black */
+    --secondary-foreground: 0 0% 100%; /* White */
+    --muted: 0 0% 96%; /* Light Gray */
+    --muted-foreground: 0 0% 45%; /* Dark Gray */
+    --accent: 45 100% 50%; /* UST Yellow */
+    --accent-foreground: 0 0% 0%; /* Black */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%; /* Light Gray Border */
+    --input: 0 0% 95%; /* Light Input Background */
+    --ring: 45 100% 50%; /* UST Yellow */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 0%; /* Black */
+    --foreground: 0 0% 100%; /* White */
+    --card: 0 0% 5%; /* Very Dark Gray */
+    --card-foreground: 0 0% 100%; /* White */
+    --popover: 0 0% 5%; /* Very Dark Gray */
+    --popover-foreground: 0 0% 100%; /* White */
+    --primary: 45 100% 50%; /* UST Yellow */
+    --primary-foreground: 0 0% 0%; /* Black */
+    --secondary: 0 0% 100%; /* White */
+    --secondary-foreground: 0 0% 100%; /* White */
+    --muted: 0 0% 10%; /* Dark Gray */
+    --muted-foreground: 0 0% 65%; /* Light Gray */
+    --accent: 220 100% 50%; /* UST Blue */
+    --accent-foreground: 0 0% 100%; /* White */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 15%; /* Dark Border */
+    --input: 0 0% 10%; /* Dark Input Background */
+    --ring: 45 100% 50%; /* UST Yellow */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

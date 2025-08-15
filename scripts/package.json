@@ -1,0 +1,12 @@
+{
+  "name": "iprayust-scripts",
+  "version": "1.0.0",
+  "description": "Scripts for iPrayUST CMS",
+  "main": "repopulate-collections.js",
+  "scripts": {
+    "repopulate": "node repopulate-collections.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}
