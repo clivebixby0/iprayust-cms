@@ -1,0 +1,336 @@
+{
+  "users": [],
+  "prayers": [
+    {
+      "id": "act-contrition",
+      "data": {
+        "content": "O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve with the help of Thy grace to sin no more and to avoid the near occasion of sin. Amen.",
+        "category": "other",
+        "description": "Traditional Act of Contrition for confession",
+        "updatedAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 254000000
+        },
+        "tags": [],
+        "subcategory": null,
+        "title": "Act of Contrition",
+        "order": 1,
+        "id": "act-contrition",
+        "createdAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 254000000
+        },
+        "isSuggested": false
+      }
+    },
+    {
+      "id": "angelus",
+      "data": {
+        "id": "angelus",
+        "category": "devotional",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 275000000
+        },
+        "order": 1,
+        "isSuggested": true,
+        "tags": [],
+        "subcategory": null,
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 275000000
+        },
+        "content": "V. The Angel of the Lord declared unto Mary.\nR. And she conceived of the Holy Spirit.\n\nHail Mary, full of grace, the Lord is with thee; blessed art thou among women and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.\n\nV. Behold the handmaid of the Lord.\nR. Be it done unto me according to thy word.\n\nHail Mary...\n\nV. And the Word was made flesh.\nR. And dwelt among us.\n\nHail Mary...\n\nV. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.\n\nLet us pray:\nPour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the incarnation of Christ, thy Son, was made known by the message of an angel, may by his passion and cross be brought to the glory of his resurrection, through the same Christ our Lord. Amen.",
+        "title": "The Angelus",
+        "description": "Traditional prayer commemorating the Annunciation"
+      }
+    },
+    {
+      "id": "before-exams",
+      "data": {
+        "description": "Prayer for exam success and peace of mind",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 509000000
+        },
+        "order": 3,
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 509000000
+        },
+        "subcategory": null,
+        "tags": [],
+        "category": "devotional",
+        "id": "before-exams",
+        "title": "Prayer Before Exams",
+        "isSuggested": false,
+        "content": "Lord Jesus, I ask for Your help as I prepare for my exams. Give me clarity of mind and calmness of heart. Help me to recall all that I have studied and to express it clearly.\n\nGrant me wisdom to understand the questions and the ability to answer them well. May Your peace fill my heart and mind, and may I trust in Your guidance throughout this exam.\n\nI offer this exam to You, Lord, and I pray that my efforts may bring glory to Your name. Amen."
+      }
+    },
+    {
+      "id": "before-study",
+      "data": {
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 363000000
+        },
+        "description": "Prayer for academic success and wisdom",
+        "updatedAt": "2025-08-15T17:47:50.958Z",
+        "id": "before-study",
+        "category": "devotional",
+        "order": 2,
+        "title": "Prayer Before Study",
+        "tags": [],
+        "content": "Come, Holy Spirit, Divine Creator, true source of light and fountain of wisdom! Pour forth your brilliance upon my intellect, dissipate the darkness which covers me, that of sin and of ignorance.\n\nGrant me a penetrating mind to understand, a retentive memory, method and ease in learning, the lucidity to comprehend, and abundant grace in expressing myself.\n\nGuide the beginning of my work, direct its progress, and bring it to successful completion. This I ask through Jesus Christ, true God and true man, living and reigning with You and the Father, forever and ever. Amen.",
+        "subcategory": null,
+        "isSuggested": false
+      }
+    },
+    {
+      "id": "car",
+      "data": {
+        "id": "car",
+        "updatedAt": "2025-08-15T17:19:11.963Z",
+        "content": "car",
+        "subcategory": null,
+        "isSuggested": false,
+        "category": "devotional",
+        "description": "car",
+        "title": "car",
+        "order": 1,
+        "createdAt": "2025-08-15T17:19:11.963Z",
+        "tags": "[]"
+      }
+    },
+    {
+      "id": "dominican-blessing",
+      "data": {
+        "subcategory": null,
+        "content": "May God the Father bless us.\nMay God the Son heal us.\nMay God the Holy Spirit enlighten us.\nMay the Holy Trinity guard our bodies, save our souls, and bring us safely to the heavenly country, where He lives and reigns forever and ever. Amen.",
+        "id": "dominican-blessing",
+        "createdAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 339000000
+        },
+        "category": "other",
+        "title": "Dominican Blessing",
+        "updatedAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 339000000
+        },
+        "description": "Traditional Dominican blessing",
+        "isSuggested": false,
+        "tags": [],
+        "order": 2
+      }
+    },
+    {
+      "id": "guardian-angel",
+      "data": {
+        "order": 1,
+        "title": "Prayer to Guardian Angel",
+        "isSuggested": false,
+        "subcategory": null,
+        "description": "Traditional prayer to one's guardian angel",
+        "tags": [],
+        "category": "protection",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 588000000
+        },
+        "content": "Angel of God, my guardian dear,\nTo whom God's love commits me here,\nEver this day be at my side,\nTo light and guard, to rule and guide. Amen.",
+        "id": "guardian-angel",
+        "updatedAt": "2025-08-15T17:47:39.791Z"
+      }
+    },
+    {
+      "id": "immaculate-heart",
+      "data": {
+        "createdAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 52000000
+        },
+        "category": "consecrations",
+        "tags": [],
+        "updatedAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 52000000
+        },
+        "description": "Complete consecration to the Immaculate Heart of Mary",
+        "content": "O Immaculate Heart of Mary, I consecrate myself to you today and forever. I give you my heart, my soul, my life, my death, and all that will follow. I place all my trust in you, and I promise to love you and honor you all the days of my life.\n\nI promise to live as a faithful child of the Church and to do all in my power to promote the glory of God and the salvation of souls. I promise to pray the Rosary daily and to make sacrifices for the conversion of sinners.\n\nO Immaculate Heart of Mary, pray for me and for the whole world. Amen.",
+        "order": 2,
+        "id": "immaculate-heart",
+        "title": "Consecration to the Immaculate Heart of Mary",
+        "subcategory": null,
+        "isSuggested": false
+      }
+    },
+    {
+      "id": "intro-1",
+      "data": {
+        "category": "introductory",
+        "isSuggested": false,
+        "id": "intro-1",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 19000000
+        },
+        "tags": [],
+        "order": 1,
+        "title": "Welcome to iPrayUST",
+        "content": "Welcome to the digital prayer companion for the University of Santo Tomas community. This app serves as your spiritual guide, offering prayers, devotions, and resources to support your faith journey.",
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 19000000
+        },
+        "subcategory": null,
+        "description": "A warm welcome message for UST students and faculty"
+      }
+    },
+    {
+      "id": "intro-2",
+      "data": {
+        "content": "The liturgy is the public worship of the Church. It is the work of Christ the Priest and of His Body, the Church. Through the liturgy, we participate in the mystery of salvation.",
+        "category": "introductory",
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 142000000
+        },
+        "order": 2,
+        "description": "Understanding the importance of liturgical worship",
+        "tags": [],
+        "isSuggested": false,
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 142000000
+        },
+        "title": "Brief Catechesis on the Liturgy",
+        "id": "intro-2",
+        "subcategory": null
+      }
+    },
+    {
+      "id": "lebron",
+      "data": {
+        "order": 1,
+        "description": "lebron",
+        "tags": "[]",
+        "title": "lebron",
+        "createdAt": "2025-08-15T17:46:42.957Z",
+        "id": "lebron",
+        "isSuggested": true,
+        "category": "test",
+        "content": "lebron",
+        "subcategory": null,
+        "updatedAt": "2025-08-15T17:47:31.944Z"
+      }
+    },
+    {
+      "id": "rosary-intro",
+      "data": {
+        "updatedAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 176000000
+        },
+        "title": "How to Pray the Rosary",
+        "createdAt": {
+          "seconds": 1755254951,
+          "nanoseconds": 176000000
+        },
+        "isSuggested": false,
+        "id": "rosary-intro",
+        "description": "Guide to praying the Holy Rosary",
+        "tags": [],
+        "content": "The Rosary is a powerful prayer that combines vocal prayer with meditation on the mysteries of our salvation. Begin with the Sign of the Cross, then pray the Apostles' Creed, Our Father, three Hail Marys, and Glory Be. Then pray five decades, each consisting of one Our Father, ten Hail Marys, and one Glory Be, while meditating on the appropriate mystery.\n\nThe Joyful Mysteries (Monday & Saturday): Annunciation, Visitation, Nativity, Presentation, Finding in the Temple\nThe Sorrowful Mysteries (Tuesday & Friday): Agony in the Garden, Scourging, Crowning with Thorns, Carrying the Cross, Crucifixion\nThe Glorious Mysteries (Wednesday & Sunday): Resurrection, Ascension, Descent of the Holy Spirit, Assumption, Coronation\nThe Luminous Mysteries (Thursday): Baptism of Jesus, Wedding at Cana, Proclamation of the Kingdom, Transfiguration, Institution of the Eucharist",
+        "subcategory": null,
+        "order": 1,
+        "category": "marian"
+      }
+    },
+    {
+      "id": "sacred-heart",
+      "data": {
+        "order": 1,
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 971000000
+        },
+        "isSuggested": false,
+        "content": "O Sacred Heart of Jesus, I consecrate myself to You today and forever. I give You my body, my soul, my life, my death, and all that will follow. I place all my trust in You, and I promise to love You and honor You all the days of my life.\n\nI promise to live as a faithful child of the Church and to do all in my power to promote the glory of God and the salvation of souls. I promise to receive Holy Communion frequently and to spend one hour in adoration before the Blessed Sacrament as often as possible.\n\nO Sacred Heart of Jesus, have mercy on me and on the whole world. Amen.",
+        "title": "Consecration to the Sacred Heart of Jesus",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 971000000
+        },
+        "tags": [],
+        "subcategory": null,
+        "id": "sacred-heart",
+        "description": "Complete consecration to the Sacred Heart of Jesus",
+        "category": "consecrations"
+      }
+    },
+    {
+      "id": "st-joseph",
+      "data": {
+        "description": "Prayer to St. Joseph for protection and intercession",
+        "order": 3,
+        "tags": [],
+        "title": "Prayer to St. Joseph",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 819000000
+        },
+        "id": "st-joseph",
+        "isSuggested": true,
+        "category": "protection",
+        "content": "O St. Joseph, whose protection is so great, so strong, so prompt before the throne of God, I place in you all my interests and desires. O St. Joseph, do assist me by your powerful intercession, and obtain for me from your divine Son all spiritual blessings, through Jesus Christ, our Lord. So that, having engaged here below your heavenly power, I may offer my thanksgiving and homage to the most loving of Fathers. O St. Joseph, I never weary contemplating you, and Jesus asleep in your arms; I dare not approach while He reposes near your heart. Press Him in my name and kiss His fine head for me and ask him to return the Kiss when I draw my dying breath. St. Joseph, Patron of departing souls - Pray for me. Amen.",
+        "subcategory": null,
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 819000000
+        }
+      }
+    },
+    {
+      "id": "st-michael",
+      "data": {
+        "description": "Powerful prayer for protection against evil",
+        "order": 2,
+        "isSuggested": false,
+        "content": "St. Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray, and do thou, O Prince of the heavenly hosts, by the power of God, cast into hell Satan, and all the evil spirits, who wander through the world seeking the ruin of souls. Amen.",
+        "subcategory": null,
+        "id": "st-michael",
+        "category": "protection",
+        "createdAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 732000000
+        },
+        "updatedAt": {
+          "seconds": 1755254950,
+          "nanoseconds": 732000000
+        },
+        "tags": [],
+        "title": "Prayer to St. Michael the Archangel"
+      }
+    },
+    {
+      "id": "test",
+      "data": {
+        "description": "test",
+        "title": "test",
+        "category": "devotional",
+        "subcategory": null,
+        "order": 1,
+        "tags": "[]",
+        "isSuggested": false,
+        "content": "test",
+        "createdAt": "2025-08-15T17:17:55.731Z",
+        "updatedAt": "2025-08-15T17:17:55.731Z",
+        "id": "test"
+      }
+    }
+  ],
+  "verses": [],
+  "categories": [],
+  "admins": []
+}
